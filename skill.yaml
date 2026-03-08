@@ -1,0 +1,10 @@
+name: wangcai-memory-chroma
+version: "1.0.0"
+description: 基于 Chroma 向量数据库的记忆系统
+author: bill hu
+tags:
+  - memory
+  - chromadb
+  - vector
+  - storage
+homepage: https://github.com/billhu-ai/wangcai-memory-chroma
